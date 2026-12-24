@@ -57,7 +57,7 @@ Recovered Password: "good-luck"
 
 Captured Flag: "nw{cybersecurity_flag_captured_2608}"
 
-Evidence: ["View PM1 – John the Ripper Screenshots" ](PM1 - John the Ripper/)
+Evidence: "View PM1 – John the Ripper Screenshots" (PM1 - John the Ripper/)
 
 ---
 
@@ -79,7 +79,7 @@ Recovered Password: "password1"
 
 Captured Flag: "nw{networkwalks_flag1_jtr_270521_1}"
 
-Evidence: ["View PM2 – Networkwalks Tools Screenshots" ](PM2 - Networkwalks Tools/)
+Evidence: "View PM2 – Networkwalks Tools Screenshots" (PM2 - Networkwalks Tools/)
 
 ---
 
